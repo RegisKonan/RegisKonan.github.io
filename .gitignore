@@ -67,3 +67,6 @@ Desktop.ini
 
 *.log
 npm-debug.log*
+
+# Files saved by the Claude desktop app
+Claude outputs/
