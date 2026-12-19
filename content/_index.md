@@ -41,6 +41,7 @@ sections:
     content:
       title: '📰 News'
       text: |-
+        * **Dec 2026** — Accepted a Master's thesis project at UPV/EHU on the **learning dynamics of Bayesian physics-informed neural networks (B-PINNs)**. Using tools such as the **neural tangent kernel (NTK)**, the goal is to understand how the loss terms and their gradients evolve during training, starting from **Burgers' equation**. Work begins in January 2027.
         * **Sep 2026** — Started the MSc in [Computational Engineering and Intelligent Systems](https://www.ehu.eus/es/web/master/master-ingenieria-computacional-sistemas-inteligentes) at UPV/EHU, Donostia-San Sebastián.
         * **May 2025** — Our paper on Bitcoin and Ripple trading with deep reinforcement learning is out on [arXiv](https://arxiv.org/abs/2505.07660).
         * **Sep 2024** — Completed my Research Technician position in Statistical Machine Learning at [BCAM](https://www.bcamath.org/), Bilbao.
@@ -62,7 +63,7 @@ sections:
         * **Deep Generative & Probabilistic Models:** Deep latent variable models, Variational Autoencoders (VAEs, β-VAEs), Bayesian deep learning, and representation learning.
         * **Complex Dynamical Systems:** Multivariate time-series analysis, visibility graphs, and complex network theory.
 
-        His current MSc work at UPV/EHU, including his Master's Thesis (TFM), focuses on Scientific Machine Learning.
+        His Master's thesis (TFM) at UPV/EHU focuses on the learning dynamics of Bayesian physics-informed neural networks, using neural tangent kernel theory to identify and explain characteristic training phases.
     design:
       columns: '1'
 
